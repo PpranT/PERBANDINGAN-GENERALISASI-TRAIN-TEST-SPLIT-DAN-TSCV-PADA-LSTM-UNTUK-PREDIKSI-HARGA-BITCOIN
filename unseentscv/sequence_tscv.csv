@@ -1,0 +1,6 @@
+Fold;Sequence Train;Sequence Test;Jumlah Train;Jumlah Test
+1;1 - 20;21 - 37;20;17
+2;1 - 37;38 - 54;37;17
+3;1 - 54;55 - 71;54;17
+4;1 - 71;72 - 88;71;17
+5;1 - 88;89 - 105;88;17
